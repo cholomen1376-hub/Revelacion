@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+}
+
+/* 🎉 BIENVENIDA */
+.hero {
+  background: linear-gradient(to right, #ffb6c1, #add8e6);
+  padding: 50px 20px;
+}
+
+.bebe {
+  width: 150px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* 📅 FECHA */
+.info {
+  padding: 40px;
+  background: #fff;
+}
+
+/* 📍 UBICACIÓN */
+.ubicacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.imagen-lugar {
+  width: 200px;
+  border-radius: 15px;
+}
+
+.direccion {
+  text-align: left;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background: #ff66b2;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
